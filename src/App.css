@@ -312,9 +312,9 @@ body {
 }
 
 .image-container img {
-  width: 150%;
-  height: 100%;
-  margin-left: -25%;
+  width: 80%;
+  height: 140%;
+  margin-left: 10%;
   object-fit: cover;
 }
 
@@ -1303,9 +1303,8 @@ body {
   }
 }
 
-/* iPhone 12 Pro media query for precise targeting */
-@media only screen 
-  and (device-width: 390px) {
+/* iPhone 12 Pro media query for precise targeting
+@media (-width: 390px) {
   
   .about .container {
     max-width: 390px;
@@ -1313,7 +1312,6 @@ body {
   
   .about-text p {
     max-width: 340px;
-    margin-left: -10px;
   }
 
   .about-stats {
@@ -1337,4 +1335,4 @@ body {
     width: 100%;
     margin-left: -31.5px;
   }
-}
+} */
