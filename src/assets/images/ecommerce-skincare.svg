@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">BU.Care skincare ecommerce website preview</title>
+  <desc id="desc">Preview of a skincare ecommerce landing page with navigation, search, cart, and hero section.</desc>
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="98" fill="#ffffff"/>
+  <line x1="0" y1="98" x2="1200" y2="98" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="36" y="58" font-family="Georgia, serif" font-size="44" font-style="italic" fill="#111111">BU</text>
+  <text x="100" y="58" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#111111">.Care</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+    <rect x="195" y="30" width="70" height="44" rx="8" fill="#0878f8"/>
+    <text x="211" y="58" fill="#ffffff">Home</text>
+    <rect x="302" y="24" width="86" height="56" rx="8" fill="#f8f8f8"/>
+    <text x="316" y="53" fill="#111111">Products</text>
+    <text x="316" y="70" font-size="12" fill="#111111">▼</text>
+    <text x="430" y="58" fill="#111111">Feature</text>
+    <text x="553" y="49" fill="#111111">About</text>
+    <text x="542" y="72" fill="#111111">Us</text>
+    <text x="645" y="58" fill="#111111">Contact</text>
+  </g>
+
+  <rect x="750" y="35" width="205" height="32" rx="8" fill="#ffffff" stroke="#cfd4dc"/>
+  <text x="762" y="57" font-family="Inter, Arial, sans-serif" font-size="16" fill="#64748b">Search Products...</text>
+  <circle cx="932" cy="51" r="7" fill="none" stroke="#777" stroke-width="3"/>
+  <line x1="937" y1="56" x2="944" y2="63" stroke="#777" stroke-width="3"/>
+
+  <rect x="990" y="28" width="52" height="44" rx="8" fill="#fafafa"/>
+  <path d="M1004 54h25l-5 16h-16z" fill="none" stroke="#444" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M1010 54l6-13m8 13-6-13" stroke="#444" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="1038" cy="27" r="11" fill="#ff1717"/>
+  <text x="1034" y="32" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="900" fill="#fff">0</text>
+  <rect x="1075" y="24" width="90" height="56" rx="10" fill="#f8f8f8"/>
+  <circle cx="1105" cy="52" r="22" fill="#eef8ff" stroke="#0a84ff"/>
+  <text x="1138" y="56" font-family="Inter, Arial, sans-serif" font-size="18" fill="#111">rr</text>
+
+  <rect x="10" y="125" width="1180" height="555" rx="22" fill="#fff7f1"/>
+  <circle cx="1000" cy="300" r="105" fill="#f3e3d8"/>
+  <text x="130" y="320" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="900" fill="#2d2d2d">IMPROVE YOUR</text>
+  <text x="202" y="385" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="400" fill="#d5a98f">SKINCARE</text>
+  <text x="202" y="452" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="400" fill="#d5a98f">PRACTICE</text>
+  <line x1="294" y1="476" x2="374" y2="476" stroke="#0a84ff" stroke-width="4"/>
+  <text x="70" y="525" font-family="Inter, Arial, sans-serif" font-size="21" fill="#374151">Let your usual skincare routine become a joyful self-care habit,</text>
+  <text x="70" y="558" font-family="Inter, Arial, sans-serif" font-size="21" fill="#374151">as our skincare treasures work wonders to show your skin's</text>
+  <text x="70" y="591" font-family="Inter, Arial, sans-serif" font-size="21" fill="#374151">natural glow.</text>
+  <rect x="70" y="635" width="125" height="50" rx="25" fill="#d5a98f"/>
+  <text x="101" y="666" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="900" fill="#ffffff">Shop Now</text>
+  <rect x="212" y="635" width="135" height="50" rx="25" fill="none" stroke="#d5a98f" stroke-width="2"/>
+  <text x="244" y="666" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="900" fill="#d5a98f">Learn More</text>
+
+  <rect x="740" y="235" width="330" height="395" rx="12" fill="#eceff5"/>
+  <circle cx="910" cy="410" r="118" fill="#d6a88f"/>
+  <circle cx="910" cy="375" r="82" fill="#f0c4af"/>
+  <path d="M828 315c50-52 130-44 173 8-63-10-116 0-173-8Z" fill="#1f2937"/>
+  <ellipse cx="880" cy="386" rx="18" ry="8" fill="#ffffff" opacity=".9"/>
+  <ellipse cx="966" cy="386" rx="18" ry="8" fill="#ffffff" opacity=".9"/>
+  <path d="M887 455c30 25 70 24 98-2" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+  <rect x="746" y="500" width="97" height="128" rx="9" fill="#f8fbff" stroke="#d2d8e3"/>
+  <rect x="762" y="515" width="65" height="18" fill="#c6d2df"/>
+  <rect x="890" y="640" width="288" height="48" rx="12" fill="#ff7448"/>
+  <text x="984" y="671" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="900" fill="#ffffff">Open Chat</text>
+</svg>

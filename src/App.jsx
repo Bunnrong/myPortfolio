@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import profileImage from './assets/images/profile.jpg';
 import carrental from './assets/images/carrental.png';
 import iread from './assets/images/iread.png';
+import brainTumorDetection from './assets/images/brain-tumor-detection.svg';
+import ecommerceSkincare from './assets/images/ecommerce-skincare.svg';
 import resume from './assets/images/resume.pdf'
 import './App.css';
 import '@fortawesome/fontawesome-free/css/all.min.css';
@@ -217,25 +219,29 @@ const About = () => {
 // Skills Component
 const Skills = () => {
   const skills = [
+    { name: 'React.js', level: 85, category: 'frontend' },
     { name: 'JavaScript', level: 90, category: 'frontend' },
-    { name: 'React', level: 85, category: 'frontend' },
-    { name: 'HTML/CSS', level: 95, category: 'frontend' },
-    { name: 'Node.js', level: 80, category: 'backend' },
-    { name: 'Python', level: 75, category: 'backend' },
-    { name: 'MongoDB', level: 70, category: 'backend' },
-    { name: 'MySQL', level: 70, category: 'backend' },
-    { name: 'Kotlin', level: 50, category: 'mobile' },
-    { name: 'Flutter', level: 40, category: 'mobile' },
-    { name: 'Git', level: 85, category: 'tools' },
-    { name: 'AWS', level: 65, category: 'tools' },
-    { name: 'Figma', level: 85, category: 'tools' }
+    { name: 'HTML', level: 95, category: 'frontend' },
+    { name: 'CSS', level: 92, category: 'frontend' },
+    { name: 'Bootstrap', level: 82, category: 'frontend' },
+    { name: 'Node.js', level: 78, category: 'backend' },
+    { name: 'Express.js', level: 74, category: 'backend' },
+    { name: 'Laravel (PHP Framework)', level: 82, category: 'backend' },
+    { name: 'RESTful API Development', level: 80, category: 'backend' },
+    { name: 'MySQL', level: 78, category: 'database' },
+    { name: 'MongoDB', level: 70, category: 'database' },
+    { name: 'Python', level: 80, category: 'programming' },
+    { name: 'Git & GitHub', level: 85, category: 'tools' },
+    { name: 'VS Code', level: 90, category: 'tools' },
+    { name: 'Postman', level: 82, category: 'tools' }
   ];
 
   const categories = {
-    frontend: 'Frontend',
-    backend: 'Backend',
-    mobile: 'Mobile',
-    tools: 'Tools & Others'
+    frontend: 'Frontend Development',
+    backend: 'Backend Development',
+    database: 'Database',
+    programming: 'Programming',
+    tools: 'Tools & Platforms'
   };
 
   const [activeCategory, setActiveCategory] = useState('all');
@@ -309,6 +315,24 @@ const Projects = () => {
       liveUrl: 'https://www.youtube.com/watch?v=eeD75EzukrI',
       githubUrl: 'https://github.com/Bunnrong/OnlineBooksReading-Using_laravel_mysql'
     },
+    {
+      id: 3,
+      title: 'BU.Care E-Commerce Website',
+      description: 'Skincare e-commerce website with product navigation, search, cart, profile menu, and a responsive shopping landing page.',
+      image: ecommerceSkincare,
+      technologies: ['React.js', 'Bootstrap', 'Node.js', 'MongoDB'],
+      liveUrl: '',
+      githubUrl: ''
+    },
+    {
+      id: 4,
+      title: 'AI-Powered Brain Tumor Detection',
+      description: 'AI web app for brain tumor detection, deployed on Hugging Face Spaces.',
+      image: brainTumorDetection,
+      technologies: ['AI', 'Machine Learning', 'Hugging Face', 'Python'],
+      liveUrl: 'https://huggingface.co/spaces/rongz/MyAi',
+      githubUrl: ''
+    },
     // {
     //   id: 3,
     //   title: 'Weather Dashboard',
@@ -331,12 +355,16 @@ const Projects = () => {
                 <img src={project.image} alt={project.title} />
                 <div className="project-overlay">
                   <div className="project-links">
-                    <a href={project.liveUrl} className="project-link">
-                      <i className="fas fa-external-link-alt"></i>
-                    </a>
-                    <a href={project.githubUrl} className="project-link">
-                      <i className="fab fa-github"></i>
-                    </a>
+                    {project.liveUrl && (
+                      <a href={project.liveUrl} className="project-link" target="_blank" rel="noreferrer">
+                        <i className="fas fa-external-link-alt"></i>
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a href={project.githubUrl} className="project-link" target="_blank" rel="noreferrer">
+                        <i className="fab fa-github"></i>
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
@@ -415,14 +443,14 @@ const Contact = () => {
               </div>
             </div>
             <div className="social-links">
-              <a href="https://github.com/Bunnrong" className="social-link" target='_blank'>
+              <a href="https://github.com/Bunnrong" className="social-link" target='_blank' rel="noreferrer">
                 <i className="fab fa-github"></i>
               </a>
-              <a href="https://www.linkedin.com/in/thorn-bunrong-8a58312a5/" className="social-link" target='_blank'>
+              <a href="https://www.linkedin.com/in/thorn-bunrong-8a58312a5/" className="social-link" target='_blank' rel="noreferrer">
                 <i className="fab fa-linkedin"></i>
               </a>
-              <a href="https://web.telegram.org/a/" className="social-link" target='_blank'>
-                <i class="fa-brands fa-telegram"></i>
+              <a href="https://web.telegram.org/a/" className="social-link" target='_blank' rel="noreferrer">
+                <i className="fa-brands fa-telegram"></i>
               </a>
             </div>
           </div>
@@ -482,7 +510,7 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <p>&copy; 2025 Bunrong Thorn. All rights reserved.</p>
-          <p>Built with React and ❤️</p>
+          <p>Built with React and care</p>
         </div>
       </div>
     </footer>
