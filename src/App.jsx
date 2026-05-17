@@ -227,7 +227,6 @@ const Skills = () => {
     { name: 'Node.js', level: 78, category: 'backend' },
     { name: 'Express.js', level: 74, category: 'backend' },
     { name: 'Laravel (PHP Framework)', level: 82, category: 'backend' },
-    { name: 'RESTful API Development', level: 80, category: 'backend' },
     { name: 'MySQL', level: 78, category: 'database' },
     { name: 'MongoDB', level: 70, category: 'database' },
     { name: 'Python', level: 80, category: 'programming' },
@@ -299,6 +298,15 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
+      title: 'AI-Powered Brain Tumor Detection',
+      description: 'AI web app for brain tumor detection, deployed on Hugging Face Spaces.',
+      image: brainTumorDetection,
+      technologies: ['AI', 'Machine Learning', 'Hugging Face', 'Python'],
+      liveUrl: 'https://huggingface.co/spaces/rongz/MyAi',
+      githubUrl: ''
+    },
+    {
+      id: 2,
       title: 'CAR RENTAL',
       description: 'Website for rental car with HTML, CSS, JavaScript.',
       image: carrental,
@@ -307,7 +315,7 @@ const Projects = () => {
       githubUrl: 'https://github.com/Bunnrong/Responsive-Website-CAR_RENTAL'
     },
     {
-      id: 2,
+      id: 3,
       title: 'Online Book Reading',
       description: 'Website free read book and have many category.',
       image: iread,
@@ -316,21 +324,12 @@ const Projects = () => {
       githubUrl: 'https://github.com/Bunnrong/OnlineBooksReading-Using_laravel_mysql'
     },
     {
-      id: 3,
+      id: 4,
       title: 'BU.Care E-Commerce Website',
       description: 'Skincare e-commerce website with product navigation, search, cart, profile menu, and a responsive shopping landing page.',
       image: ecommerceSkincare,
       technologies: ['React.js', 'Bootstrap', 'Node.js', 'MongoDB'],
       liveUrl: '',
-      githubUrl: ''
-    },
-    {
-      id: 4,
-      title: 'AI-Powered Brain Tumor Detection',
-      description: 'AI web app for brain tumor detection, deployed on Hugging Face Spaces.',
-      image: brainTumorDetection,
-      technologies: ['AI', 'Machine Learning', 'Hugging Face', 'Python'],
-      liveUrl: 'https://huggingface.co/spaces/rongz/MyAi',
       githubUrl: ''
     },
     // {
