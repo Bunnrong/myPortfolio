@@ -188,7 +188,7 @@ const About = () => {
             </p>
             <div className="about-stats">
               <div className="stat">
-                <h3>25+</h3>
+                <h3>10+</h3>
                 <p>Projects Completed</p>
               </div>
               <div className="stat">
@@ -196,7 +196,7 @@ const About = () => {
                 <p>Years Experience</p>
               </div>
               <div className="stat" id='happy'>
-                <h3>20+</h3>
+                <h3>6+</h3>
                 <p>Happy Clients</p>
               </div>
             </div>
@@ -302,8 +302,8 @@ const Projects = () => {
       description: 'AI web app for brain tumor detection, deployed on Hugging Face Spaces.',
       image: brainTumorDetection,
       technologies: ['AI', 'Machine Learning', 'Hugging Face', 'Python'],
-      liveUrl: 'https://huggingface.co/spaces/rongz/MyAi',
-      githubUrl: ''
+      liveUrl: 'https://huggingface.co/spaces/Torre2/AI-Powered-Brian-Tumor-Detection',
+      githubUrl: 'https://github.com/thorn-bunrong/AI-Powered_Brain_Tumor_Detection'
     },
     {
       id: 2,
@@ -509,7 +509,6 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <p>&copy; 2025 Bunrong Thorn. All rights reserved.</p>
-          <p>Built with React and care</p>
         </div>
       </div>
     </footer>
